@@ -11,3 +11,9 @@ SELECT title
 FROM movies
 ORDER BY title ASC
 LIMIT 5 OFFSET 5;
+
+-- Q3: List all buildings that have employees
+SELECT DISTINCT b.building_name, b.capacity
+FROM buildings AS b
+INNER JOIN employees AS e
+    ON b.building_name = e.building;
